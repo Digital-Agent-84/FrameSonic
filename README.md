@@ -31,10 +31,10 @@ It runs on your own computer. There is no account and no tracking.
 
 It's two files and nothing needs installing:
 
-- `server.ps1` is a small web server written in PowerShell, which is built into Windows 10. It listens on port 8787, serves the page, saves settings to `settings.json`, talks to Sonos, handles uploads, and fetches lyrics.
+- `server.ps1` is a small web server written in PowerShell. It listens on port 8787, serves the page, saves settings to `settings.json`, talks to Sonos, handles uploads, and fetches lyrics.
 - `index.html` is the display: one self-contained page of HTML, CSS and JavaScript with no framework. Edge runs it full screen in kiosk mode and loads posters straight from Plex or TMDB.
 
-`Start-PosterDisplay.bat` starts the server and launches Edge. No Python, Node or database, and nothing runs in the cloud.
+`Start-PosterDisplay.bat` starts the server and launches Edge. No Python, Node or database, and nothing runs in the cloud. Place a shortcut for this file in your startup folder to have FrameSonic launch on Windows startup. 
 
 ## Getting started
 
