@@ -1,5 +1,5 @@
 # FrameSonic
-Your home Cinema wall display
+Your home cinema wall.
 
 
 # FrameSonic
