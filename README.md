@@ -8,22 +8,21 @@ It runs on your own computer. There is no account and no tracking.
 
 ## What it does
 
-- **Posters:** a slideshow from your Plex library or from TMDB, with a NEW ribbon on recent additions
-- **Now Playing:** switches to whatever is playing on Plex (movies, TV episodes, music), with a progress bar and optional screen dimming
+- **Posters:** a slideshow from your Plex library or from TMDB
+- **Now Playing:** switches to whatever is playing on Plex (movies, TV episodes, Music), with a progress bar and optional screen dimming
 - **Sonos:** album art, song and artist, a recently played list, and lyrics in time with the song when they can be found
 - **Custom:** your own picture or slideshow, from a folder
 - **Auto mode:** shows Sonos while music plays, posters otherwise
-- Footer with year, runtime, rating, Rotten Tomatoes scores and tagline
-- Badge pictures for resolution, sound, video codec, aspect ratio, source and rating (you supply the images)
+- Footer with year, runtime, rating, Rotten Tomatoes scores and tagline and optional clock
+- Badge pictures for resolution, sound, video codec, aspect ratio, source and rating
 - Colors that match each poster or album cover
-- Your own header images, including animated GIFs, plus a clock
+- Your own header images, including animated GIFs
 - Burn-in protection and quiet hours
 - Control and settings from your phone
-- A poster cache size limit and a clear-cache button
 
 ## What you need
 
-- Windows 10 with Microsoft Edge
+- Windows 10 or later with Microsoft Edge
 - A TV or monitor, ideally in portrait
 - A Plex server and token, or a free [TMDB](https://www.themoviedb.org/) API key
 - Optional: Sonos speakers on the same network
