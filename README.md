@@ -1,6 +1,4 @@
 # FrameSonic
-Your home cinema wall.
-
 
 # FrameSonic
 
