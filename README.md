@@ -18,7 +18,7 @@ It runs on your own computer. There is no account and no tracking.
 - Colors that match each poster or album cover
 - Your own header images, including animated GIFs
 - Burn-in protection and quiet hours
-- Control and settings from your phone
+- Control FrameSonic and change settings from your phone or the host PC
 
 ## What you need
 
