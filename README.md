@@ -56,7 +56,7 @@ Highly tweakable with many settings and runs locally.
   <br>
 </p>
 
-2. Download **`images.zip`**, unzip it and place the images folder with the above 5 files.
+2. Download **`images.zip`**, unzip it and place the images folder with the above 5 files. <br>
   This folder contains sample header images, along with the badges folder that contains the image files for audio/video codec, MPAA ratings, surround sound mode etc..
 
 <p align="center">
