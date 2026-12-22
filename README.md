@@ -11,7 +11,7 @@ Highly tweakable and runs locally.
 ## What it does
 
 - **Posters:** a slideshow from your Plex library or from TMDB, duration time of your choosing
-- **Now Playing:** switches to whatever is playing on Plex (movies, TV episodes, Music), with a progress bar and optional screen dimming
+- **Now Playing:** switches to media that is playing on Plex, with a progress bar and optional screen dimming
 - **Sonos:** album art, song and artist, a recently played list, and lyrics in time with the song when they can be found
 - **Custom Images:** your own picture or slideshow
 - **Auto mode:** shows Sonos album artwork when playing, back to posters when no music is playing
