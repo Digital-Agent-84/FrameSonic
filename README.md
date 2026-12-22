@@ -16,7 +16,7 @@ Highly tweakable with many settings and runs locally.
 - **Custom Images:** your own picture or slideshow
 - **Auto mode:** shows Sonos album artwork when playing, back to posters when no music is playing
 - Upload your own custom header images, including animated GIFs
-- Cell Phone Controls: Control FrameSonic and change settings from your phone or the host PC
+- Mobile Settings: Control FrameSonic and change settings from your phone
 <br>
 <p align="center">
   <img src="images/FrameSonicmovies.png" alt="FrameSonic header options" width="100%">
