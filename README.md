@@ -38,19 +38,6 @@ Highly tweakable with many settings and runs locally.
 - A Plex server [How to find your PLEX token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/), or a free [TMDB](https://www.themoviedb.org/) API key
 - Optional: Sonos speakers on the same network
 
-## How it works
-
-There's nothing to install. FrameSonic is a small set of plain files that run with what Windows already has:
-
-* `server.ps1` is a small web server written in PowerShell. It listens on port 8787, serves the page, saves your settings to `settings.json`, talks to Sonos, handles uploads, and fetches lyrics.
-* `index.html` is the display: one self-contained page of HTML, CSS and JavaScript with no framework. Edge runs it full screen in kiosk mode and loads posters straight from Plex or TMDB.
-* `Start-PosterDisplay.bat` starts the server and launches Edge. Put a shortcut to it in your startup folder (`shell:startup`) to have FrameSonic launch when Windows starts.
-* `Setup-Remote.bat` is optional. Run it once as administrator to allow phone control on your home network and set a PIN.
-* `Clear-Cache.ps1` empties the saved poster images and restarts the display. The settings page runs it for you.
-
-A few folders are created or used as you go: `badges` for your badge pictures, `custom` for your own images, and `profile` for Edge's saved data and poster cache. Header images sit in the app folder.
-
-No Python, Node or database, and nothing runs in the cloud.
 ## Getting started
 
 1. **Download these 5 files** and put them together in one folder:
