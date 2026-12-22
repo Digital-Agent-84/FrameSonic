@@ -25,12 +25,6 @@ Highly tweakable and runs locally.
 <br>
 <br>
 
-<p align="center">
-  <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
-  <br>
-  <sub>Customizable footer settings</sub>
-</p>
-
 ## What you need
 
 - Windows 10 or later with Microsoft Edge
@@ -74,6 +68,12 @@ Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN.
 - Put your own pictures in `custom\Single` (static) or `custom\Rotate` (slideshow), or upload them from the settings page.
 
 The folders are created for you when the server starts. Badge images are not included in this project.
+
+<p align="center">
+  <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
+  <br>
+  <sub>Customizable footer settings</sub>
+</p>
 
 ## Privacy
 
