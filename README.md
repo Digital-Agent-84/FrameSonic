@@ -17,7 +17,13 @@ Highly tweakable with many settings and runs locally.
 - **Auto mode:** shows Sonos album artwork when playing, back to posters when no music is playing
 - Upload your own custom header images, including animated GIFs
 - Cell Phone Controls: Control FrameSonic and change settings from your phone or the host PC
-
+<br>
+<p align="center">
+  <img src="images/FrameSonicmovies.png" alt="FrameSonic header options" width="100%">
+  <br>
+  <sub>Choose from a variety of header images or upload your own, animated GIFs supported!</sub>
+<br>
+<br>
 <p align="center">
   <img src="images/FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
   <br>
