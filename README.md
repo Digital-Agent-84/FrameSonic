@@ -75,7 +75,7 @@ Highly tweakable with many settings and runs locally.
     - **Plex**: your server's IP address and your [Plex token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
     - **TMDB** *(optional, instead of or alongside Plex)*: your [TMDB](https://www.themoviedb.org/) API key available under your Profile in the API tab. 
 
-    Once connected, the **Status** tab shows a green dot. To confirm your posters load, open **Backup & tools** and click **Test Connection**.
+    Once connected, the **Status** tab shows a green dot. 
 5. Optional: add a shortcut to `Start-PosterDisplay.bat` to your Windows startup folder (`shell:startup`) so it automatically runs at PC logon.
 
 <p align="center">
