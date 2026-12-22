@@ -51,11 +51,13 @@ Highly tweakable with many settings and runs locally.
   <img src="images/files.jpg" alt="file setup" width="100%">
   <br>
   <sub>File structure</sub>
+  <br>
 2. Download images.zip, unzip it and place the images folder with the above 5 files. This folder contains sample header images, along with the badges folder that contains the image files for audio/video codec, MPAA ratings, surround sound mode etc..
 <p align="center">
   <img src="images/files2.jpg" alt="image folder downloaded" width="100%">
   <br>
   <sub>File structure with image folder added in</sub>
+  <br>
 3. Double-click `Start-PosterDisplay.bat`. The display opens full screen.
 4. Press **S** (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
 5. Optional: add a shortcut to `Start-PosterDisplay.bat` to your Windows startup folder (`shell:startup`) so it automatically runs at PC logon.
