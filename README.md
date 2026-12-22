@@ -4,7 +4,7 @@
 
 ![FrameSonic](images/FrameSonicheader2.png)
 
-FrameSonic turns a TV into a digital poster display for your movie collection. It's open source that runs on a Windows PC, and it shows posters of your media with the year, runtime, rating, critic scores and tagline. Posters are shown from your personal Plex collection or from TMDB with a free API key. When Plex starts playing media from your collection, it displays the current playing poster along with a runtime display. If you have a Sonos speaker solution, when music plays it will shows the album art and synced lyrics of the track.
+FrameSonic turns a TV into a digital poster display for your movie collection. It's open source that runs on a Windows PC, and displays posters of your media ( along with the year, runtime, rating, critic scores and tagline). Posters are shown from your personal Plex collection or from TMDB (available with a free API key). When Plex starts playing media from your collection, it displays the current playing poster along with a runtime display. If you have a Sonos speaker solution, music playing will shows the album art and synced lyrics of the track.
 
 Highly tweakable and runs locally. 
 
