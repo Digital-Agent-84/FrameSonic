@@ -81,6 +81,10 @@ The custom image folders are created for you when the server starts.
   <sub>Customizable footer badges</sub>
 </p>
 
+### Roadmap
+
+Trailers: a trailer button added to the mobile settings page that will have an overlay popup to play the trailer for the poster being displayed
+
 ## Privacy
 
 Everything runs on your own PC. Your Plex and TMDB keys stay in `settings.json`, which is plain text, so don't share it. The app only talks to your Plex server, TMDB, and a lyrics service ([LRCLIB](https://lrclib.net/)) while music is playing. It also loads fonts from Google Fonts and looks up song lengths for radio on Apple's iTunes search.
