@@ -24,6 +24,12 @@ Highly tweakable and runs locally.
   <sub>Different views for music that is playing through Sonos</sub>
 </p>
 
+<p align="center">
+  <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
+  <br>
+  <sub>Customizable footer settings</sub>
+</p>
+
 ## What you need
 
 - Windows 10 or later with Microsoft Edge
