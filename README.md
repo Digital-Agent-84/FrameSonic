@@ -23,8 +23,8 @@ Highly tweakable and runs locally.
   <br>
   <sub>Different views for music that is playing through Sonos</sub>
 </p>
-
-
+</p>
+</p>
 
 <p align="center">
   <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
