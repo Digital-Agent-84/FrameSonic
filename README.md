@@ -57,6 +57,8 @@ Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN.
 
 <p align="center">
   <img src="images/FrameSonicsettings.png" alt="FrameSonic settings" width="100%">
+  <br>
+  <sub>Cell phone settings page</sub>
 </p>
 
 ### Badges and custom pictures
