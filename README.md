@@ -72,7 +72,7 @@ The custom image folders are created for you when the server starts.
 <p align="center">
   <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
   <br>
-  <sub>Customizable footer settings</sub>
+  <sub>Customizable footer badges</sub>
 </p>
 
 ## Privacy
