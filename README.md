@@ -10,13 +10,12 @@ Highly tweakable with many settings and runs locally.
 
 ## What it does
 
-- **Posters:** a slideshow from your Plex library or from TMDB
-- **Now Playing:** switches to media that is playing on Plex, with a progress bar and optional screen dimming
-- **Sonos:** album art, song and artist, a recently played list, and lyrics in time with the song when they can be found
-- **Custom Images:** your own picture or slideshow
-- **Auto mode:** shows Sonos album artwork when playing, back to posters when no music is playing
-- Upload your own custom header images, including animated GIFs
-- Mobile Settings: Control FrameSonic and change settings from your phone
+- **Posters**: a slideshow of movies and shows from your Plex library or TMDB.
+- **Now Playing**: when something plays on Plex, the display switches to it with a progress bar. Optional screen dimming.
+- **Sonos**: shows album art, song and artist, recently played tracks, and lyrics in time with the music when they can be found.
+- **Auto mode**: shows Sonos artwork while music plays, then goes back to posters when it stops.
+- **Custom images**: show your own picture or slideshow, with your own header images, including animated GIFs.
+- **Phone remote**: control FrameSonic and change settings from your phone.
 <br>
 <p align="center">
   <img src="images/FrameSonicmovies.png" alt="FrameSonic header options" width="100%">
