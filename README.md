@@ -70,7 +70,7 @@ Highly tweakable with many settings and runs locally.
 </p>
 
 3. Double-click `Start-PosterDisplay.bat`. The display will launch in Edge in full screen.
-4. Press **S** (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
+4. Press **S** on your keyboard (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
 5. Optional: add a shortcut to `Start-PosterDisplay.bat` to your Windows startup folder (`shell:startup`) so it automatically runs at PC logon.
 
 <p align="center">
