@@ -64,10 +64,10 @@ Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN.
 
 ### Badges and custom pictures
 
-- Put badge images in a `badges` folder next to the app, in these sub-folders: `AspectRatio`, `Audio`, `MPAA`, `Resolution`, `Source` and `videocodec`.
+- Badge images are shown for: `AspectRatio`, `Audio`, `MPAA Rating`, `Resolution`, `Source` and `videocodec`.
 - Put your own pictures in `custom\Single` (static) or `custom\Rotate` (slideshow), or upload them from the settings page.
 
-The folders are created for you when the server starts. Badge images are not included in this project.
+The custom image folders are created for you when the server starts. 
 
 <p align="center">
   <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
