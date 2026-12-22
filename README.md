@@ -22,7 +22,9 @@ It runs on your own computer. There is no account and no tracking.
 - Burn-in protection and quiet hours
 - Control FrameSonic and change settings from your phone or the host PC
 
-![FrameSonic](FrameSonicmusic.png)
+<p align="center">
+  <img src="FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
+</p>
 
 ## What you need
 
