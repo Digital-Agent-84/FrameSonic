@@ -46,7 +46,7 @@ Highly tweakable with many settings and runs locally.
     - **`index.html`**: the display itself, which draws the posters, footer, lyrics and Now Playing screen on your TV.
     - **`Start-PosterDisplay.bat`**: starts the server and opens Edge in fullscreen kiosk mode. This is the file you add to your Windows startup folder.
     - **`Setup-Remote.bat`**: one-time setup that lets your phone reach the admin page over your network, so you can use `/remote` **(optional)**.
-    - **`Clear-Cache.ps1`**: empties Edge's saved poster cache and sets the cache size limit that the start script uses.
+    - **`Clear-Cache.ps1`**: empties Edge's saved poster cache and sets the cache size limit that the startup script uses.
 <p align="center">
   <img src="images/files.jpg" alt="file setup" width="100%">
   <br>
