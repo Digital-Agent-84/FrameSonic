@@ -49,7 +49,7 @@ Highly tweakable with many settings and runs locally.
     - **`Clear-Cache.ps1`**: empties Edge's saved poster cache and sets the cache size limit that the start script uses.
 2. Double-click `Start-PosterDisplay.bat`. The display opens full screen.
 3. Press **S** (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
-4. Optional: add `Start-PosterDisplay.bat` (or a shortcut to it) to your Windows startup folder (`shell:startup`) so it runs at logon.
+4. Optional: add a shortcut to `Start-PosterDisplay.bat` to your Windows startup folder (`shell:startup`) so it automatically runs at PC logon.
 
 <p align="center">
   <img src="images/FrameSonicsettings.png" alt="FrameSonic settings" width="100%">
