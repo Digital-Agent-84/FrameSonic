@@ -20,6 +20,8 @@ Highly tweakable and runs locally.
 
 <p align="center">
   <img src="images/FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
+  <br>
+  <sub>Different views for Music that is playing through Sonos</sub>
 </p>
 
 ## What you need
