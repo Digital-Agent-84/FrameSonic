@@ -84,7 +84,7 @@ Highly tweakable with many settings and runs locally.
   <sub>Settings menu - opened by pressing 's' on your keyboard</sub>
 </p>
 
-### Phone control
+### Phone control (optional)
 
 Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN. It prints an address like `http://192.168.1.50:8787/remote` to open on your phone. This opens the port on your home network, so set a PIN.
 
