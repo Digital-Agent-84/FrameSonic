@@ -22,9 +22,8 @@ Highly tweakable and runs locally.
   <img src="images/FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
   <br>
   <sub>Different views for music that is playing through Sonos</sub>
-</p>
-</p>
-</p>
+<br>
+<br>
 
 <p align="center">
   <img src="images/FrameSonicfooter.png" alt="FrameSonic footer" width="100%">
