@@ -4,23 +4,19 @@
 
 ![FrameSonic](images/FrameSonicheader2.png)
 
-FrameSonic turns a TV into a digital poster display for your movie collection. It's open source software that runs on a Windows PC, and it shows posters of your media with the year, runtime, rating, critic scores and tagline. Posters are shown from your personal Plex collection or from TMDB with a free API key they offer. When Plex starts playing media from your collection, it displays the current playing poster along with a runtime display. If you have a Sonos solution, when music plays it will shows the album art and synced lyrics of the track.
+FrameSonic turns a TV into a digital poster display for your movie collection. It's open source that runs on a Windows PC, and it shows posters of your media with the year, runtime, rating, critic scores and tagline. Posters are shown from your personal Plex collection or from TMDB with a free API key. When Plex starts playing media from your collection, it displays the current playing poster along with a runtime display. If you have a Sonos speaker solution, when music plays it will shows the album art and synced lyrics of the track.
 
-It runs on your own computer. There is no account and no tracking.
+Highly tweakable and runs locally. 
 
 ## What it does
 
 - **Posters:** a slideshow from your Plex library or from TMDB
 - **Now Playing:** switches to whatever is playing on Plex (movies, TV episodes, Music), with a progress bar and optional screen dimming
 - **Sonos:** album art, song and artist, a recently played list, and lyrics in time with the song when they can be found
-- **Custom:** your own picture or slideshow, from a folder
-- **Auto mode:** shows Sonos while music plays, posters otherwise
-- Footer with year, runtime, rating, Rotten Tomatoes scores and tagline and optional clock
-- Badge pictures for resolution, sound, video codec, aspect ratio, source and rating
-- Colors that match each poster or album cover
-- Your own header images, including animated GIFs
-- Burn-in protection and quiet hours
-- Control FrameSonic and change settings from your phone or the host PC
+- **Custom Images:** your own picture or slideshow
+- **Auto mode:** shows Sonos album artwork when playing, back to posters when no music is playing
+- Upload your own custom header images, including animated GIFs
+- Cell Phone Controls: Control FrameSonic and change settings from your phone or the host PC
 
 <p align="center">
   <img src="images/FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
