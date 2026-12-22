@@ -52,12 +52,18 @@ No Python, Node or database, and nothing runs in the cloud.
 3. Press **S** (or click the top-left corner) to open settings. Enter your Plex address and token, or a TMDB key, then use **Test connection**.
 4. Optional: add `Start-PosterDisplay.bat` (or a shortcut to it) to your Windows startup folder (`shell:startup`) so it runs at logon.
 
+<p align="center">
+  <img src="images/FrameSonicsettings.png" alt="FrameSonic settings" width="100%">
+  <br>
+  <sub>Settings menu - opened by pressing 's' on your keyboard</sub>
+</p>
+
 ### Phone control
 
 Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN. It prints an address like `http://192.168.1.50:8787/remote` to open on your phone. This opens the port on your home network, so set a PIN.
 
 <p align="center">
-  <img src="images/FrameSonicmobilesettings.png" alt="FrameSonic settings" width="100%">
+  <img src="images/FrameSonicmobilesettings.png" alt="FrameSonic mobile settings" width="100%">
   <br>
   <sub>Cell phone settings page</sub>
 </p>
