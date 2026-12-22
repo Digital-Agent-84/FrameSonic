@@ -23,7 +23,7 @@ It runs on your own computer. There is no account and no tracking.
 - Control FrameSonic and change settings from your phone or the host PC
 
 <p align="center">
-  <img src="images/FrameSonicmusic3.png" alt="FrameSonic music screens" width="100%">
+  <img src="images/FrameSonicmusic.png" alt="FrameSonic music screens" width="100%">
 </p>
 
 ## What you need
