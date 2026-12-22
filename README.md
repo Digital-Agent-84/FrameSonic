@@ -54,6 +54,10 @@ Place a shortcut for this file in your startup folder to have FrameSonic launch 
 
 Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN. It prints an address like `http://192.168.1.50:8787/remote` to open on your phone. This opens the port on your home network, so set a PIN.
 
+<p align="center">
+  <img src="Settings.png" alt="FrameSonic settings" width="100%">
+</p>
+
 ### Badges and custom pictures
 
 - Put badge images in a `badges` folder next to the app, in these sub-folders: `AspectRatio`, `Audio`, `MPAA`, `Resolution`, `Source` and `videocodec`.
