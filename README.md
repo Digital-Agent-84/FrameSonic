@@ -57,7 +57,7 @@ No Python, Node or database, and nothing runs in the cloud.
 Right-click `Setup-Remote.bat`, choose **Run as administrator**, and pick a PIN. It prints an address like `http://192.168.1.50:8787/remote` to open on your phone. This opens the port on your home network, so set a PIN.
 
 <p align="center">
-  <img src="images/FrameSonicsettings.png" alt="FrameSonic settings" width="100%">
+  <img src="images/FrameSonicmobilesettings.png" alt="FrameSonic settings" width="100%">
   <br>
   <sub>Cell phone settings page</sub>
 </p>
