@@ -47,20 +47,26 @@ Highly tweakable with many settings and runs locally.
     - **`Start-PosterDisplay.bat`**: starts the server and opens Edge in fullscreen kiosk mode. This is the file you add to your Windows startup folder.
     - **`Setup-Remote.bat`**: one-time setup that lets your phone reach the admin page over your network, so you can use `/remote` **(optional)**.
     - **`Clear-Cache.ps1`**: empties Edge's saved poster cache and sets the cache size limit that the startup script uses.
+
 <p align="center">
   <img src="images/files.jpg" alt="file setup" width="100%">
   <br>
   <sub>File structure</sub>
   <br>
   <br>
-2. Download **images.zip**, unzip it and place the images folder with the above 5 files.
+</p>
+
+2. Download **`images.zip`**, unzip it and place the images folder with the above 5 files.
   This folder contains sample header images, along with the badges folder that contains the image files for audio/video codec, MPAA ratings, surround sound mode etc..
+
 <p align="center">
   <img src="images/files2.jpg" alt="image folder downloaded" width="100%">
   <br>
   <sub>File structure with image folder added in</sub>
   <br>
   <br>
+</p>
+
 3. Double-click `Start-PosterDisplay.bat`. The display opens full screen.
 4. Press **S** (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
 5. Optional: add a shortcut to `Start-PosterDisplay.bat` to your Windows startup folder (`shell:startup`) so it automatically runs at PC logon.
