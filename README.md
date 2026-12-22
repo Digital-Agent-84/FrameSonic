@@ -22,6 +22,8 @@ It runs on your own computer. There is no account and no tracking.
 - Burn-in protection and quiet hours
 - Control FrameSonic and change settings from your phone or the host PC
 
+![FrameSonic](FrameSonicemusic.png)
+
 ## What you need
 
 - Windows 10 or later with Microsoft Edge
