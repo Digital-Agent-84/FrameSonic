@@ -81,7 +81,7 @@ The custom image folders are created for you when the server starts.
   <sub>Customizable footer badges</sub>
 </p>
 
-### Roadmap
+### Future Features
 
 Trailers: a trailer button added to the mobile settings page that will have an overlay popup to play the trailer for the poster being displayed
 
