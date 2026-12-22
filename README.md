@@ -34,7 +34,7 @@ Highly tweakable with many settings and runs locally.
 ## What you need
 
 - Windows 10 or later with Microsoft Edge
-- A TV or monitor, ideally in portrait
+- A TV or monitor, rotated in portrait orientation
 - A Plex server and your PLEX token [How to find your PLEX token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/), or a free [TMDB](https://www.themoviedb.org/) API key
 - Optional: Sonos speakers on the same network
 
