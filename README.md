@@ -45,15 +45,10 @@ Highly tweakable with many settings and runs locally.
     - **`server.ps1`**: the small PowerShell web server that talks to Plex, TMDB and Sonos, saves your settings, and takes commands from the phone remote.
     - **`index.html`**: the display itself, which draws the posters, footer, lyrics and Now Playing screen on your TV.
     - **`Start-PosterDisplay.bat`**: starts the server and opens Edge in fullscreen kiosk mode. This is the file you add to your Windows startup folder.
-    - **`Setup-Remote.bat`**: one-time setup that lets your phone reach the admin page over your network, so you can use `/remote` (optional).
+    - **`Setup-Remote.bat`**: one-time setup that lets your phone reach the admin page over your network, so you can use `/remote` **(optional)**.
     - **`Clear-Cache.ps1`**: empties Edge's saved poster cache and sets the cache size limit that the start script uses.
-
-
-
-
-1. Download this folder to your PC.
 2. Double-click `Start-PosterDisplay.bat`. The display opens full screen.
-3. Press **S** (or click the top-left corner) to open settings. Enter your Plex address and token, or a TMDB key, then use **Test connection**.
+3. Press **S** (or click the top-left corner) to open settings. Go to 'App Connections' Enter your Plex ip address and token, or a TMDB key. The Status tab will give you a green dot if connected. Backup and Tools has a **Test Connection** button to verify it pulls the posters.
 4. Optional: add `Start-PosterDisplay.bat` (or a shortcut to it) to your Windows startup folder (`shell:startup`) so it runs at logon.
 
 <p align="center">
